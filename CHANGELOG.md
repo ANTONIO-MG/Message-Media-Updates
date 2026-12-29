@@ -2,6 +2,11 @@
 
 The newest version is at the top. The program shows these words to people when they update, so write them plainly.
 
+## 1.3.0 (29 December 2026)
+
+### New
+- Backups on GitHub: keep the church's songs, backgrounds and settings in the church's private place on GitHub, every day by itself, and bring them back on any computer. Nothing is sent if that place is ever made public.
+
 ## 1.2.0 (29 December 2026)
 
 ### New

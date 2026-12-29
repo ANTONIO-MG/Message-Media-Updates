@@ -165,6 +165,17 @@ Old Windows videos (WMV, AVI) must be saved as MP4 first.
 
 The standard sermons and the Bible are left out, because every computer has them.
 
+## Backups on GitHub
+
+1. Open **Library** and find **GitHub**.
+2. Choose **Make the key on GitHub** and sign in.
+3. Under Repository access, choose only `Message-Media-Backups`. Check that Contents is "Read and write", then generate the key.
+4. Copy the key, paste it in Message Media and choose **Connect GitHub**.
+
+The daily backup then goes there too. On another computer, connect the same way, choose a backup marked GitHub, and restore it. The key is like a password: give it only to people you trust with the whole library.
+
+Message Media refuses to send anything if the repository is public.
+
 ## Google Drive
 
 Open **Library** and choose **Connect Google Drive**. Sign in to the church's account in your web browser. The daily backup then goes there too, and any computer signed in to the same account can restore it. Message Media sees only the files it put there itself.
