@@ -16,7 +16,7 @@ The dark side on the right always shows what the church sees. A red edge means s
 - **Top:** Present, Customise, Library and Help. The sun and moon change between light and dark colours.
 - **Left:** search, and the list of what you chose along the bottom.
 - **Middle:** the slides of what is open.
-- **Right:** the live picture, its controls, and five panels: Service, Screens, Announce, Listen and Phones.
+- **Right:** the live picture, its controls, and five panels: Schedule, Screens, Announce, Listen and Phones.
 
 Drag the lines between the parts to make them wider or narrower. Drag the line under the live picture to make it larger. Double-click a line to put it back.
 
@@ -90,7 +90,7 @@ This works on the live picture, in **Plain text** and in **One screen**.
 - It waits while the screen is black, or while you hold a word.
 - **Background, font and style** opens its own look: pictures or videos behind it, font, size, colours, position and the movement between slides.
 - The last 60 quotes stay in the list, also without the internet.
-- **Add to order** on the newest quote always opens the newest one, so next week's service has next week's quote.
+- **Add to schedule** on the newest quote always opens the newest one, so next week's service has next week's quote.
 
 ## Announcements
 
@@ -107,11 +107,33 @@ It appears over whatever is live, and also when the screen is black. **Take off*
 
 Make a waiting screen, a poster or a notice. Add words, a scripture, a clock or a countdown, and drag them into place. A countdown starts when it goes on the screen.
 
-## Order of service
+## Schedule for the day
 
-- Open an item and choose **Add to order**.
-- Use the arrows to move items up and down.
-- Click an item to open it.
+- **Drag** a song, scripture, sermon, presentation, quote, illustration, thumbnail or media file from the list into **Schedule**. It opens by itself when you start to drag.
+- Drag one slide, such as a single verse or paragraph, to come back to that exact place. You can also open an item and choose **Add to schedule**.
+- For an announcement, open **Announce**, choose it, then **Add to schedule**.
+- **Click** an item to go straight to it, then show it as usual.
+- Drag items to change their order, or use the arrows. Type a line such as "Prayer" to keep your place.
+- Click the date to plan another day. The arrows beside it go one day at a time. An empty day can copy another day's items.
+- Everything is saved at once. It is still there when you close the program and open it again.
+
+## Media: videos, pictures and music
+
+1. Choose **Media** along the bottom, then **Add media files**. You can also drag files in from a folder.
+2. Click one to open it. For a video, find the place you want; only you see it.
+3. Choose **Show and play** (or **Show on the screen** for a picture). Press **Space** to pause and play, and **Enter** to show.
+
+- **Jump:** press anywhere on the time line, use the 10-second buttons, or type a time such as 1:30. **Mark** a place, such as a chorus, to jump to it with one click or drag it into the schedule.
+- **Play a part:** set **Start at** and **End at**, or go there and press **Start here** and **End here**. Tick **Repeat** to play it again and again.
+- **Sound:** each file has its own volume, and can rise and fall softly. Choose the speakers under **Play through**.
+- **On the screen:** full screen, half, centre or a corner. Tick **Move and resize it by hand** to drag it. You can also turn it, mirror it or fill the space.
+- **Music** plays under whatever is on the screen, so words can stay up. Choose **Show its title on the screen** to show it with a picture.
+- **Playlist:** drag media into it and choose **Play the list**. Pictures stay for the time you choose.
+- What is playing is always on the right, under the live picture, with pause, volume and **Fade out**.
+
+Formats: MP4, MOV, MKV, WebM, AVI, WMV, MPG, MTS, FLV, 3GP and more; MP3, M4A, WAV, FLAC, OGG, WMA, AIFF and more; JPG, PNG, GIF, WebP, SVG, TIFF, and HEIC on a Mac. Some are converted once when you add them, which can take a while for a long video.
+
+The sound comes from this computer. It is not sent over NDI®, the browser source or the link for phones, so bring it into OBS or vMix from the computer's sound output. Copy-protected files, such as films from a store, cannot be played.
 
 ## Preview first with studio mode
 
@@ -119,6 +141,9 @@ Tick **Studio mode** at the top right. A click then goes to the preview, and **G
 
 ## Screens
 
+- **A projector or second monitor is always filled completely.** Connect it and the live picture opens on it by itself, over the menu bar or taskbar. With only one screen, the live picture opens in a window, so that it does not cover your controls.
+- **If the projector shows a copy of your screen**, let the computer use it as a separate one. On Windows, press **Windows + P** and choose **Extend**. On a Mac, open **System Settings > Displays** and set it to an extended display.
+- If you move the program to the other monitor, the live picture fills the one you left.
 - Choose **Screens** on the right to set what each display shows: the live screen, the stage screen or the alternative display.
 - The **stage screen** shows the singer or speaker the words now and next.
 - The **alternative display** shows the same words in another look, such as two lines at the bottom for a broadcast.
@@ -199,4 +224,6 @@ Open **Library** and choose **Look for duplicates**. The fullest version of each
 - **A song disappeared:** open **Library** and restore a backup with **Add what is missing**.
 - **Phones cannot open the link:** check that they are on the same Wi-Fi. Some guest networks block it.
 - **No quote of the day:** check the internet connection, then choose **Get today's quote**. An older quote can still be shown.
+- **No sound from a video or song:** check its volume, the volume under the live picture, and **Play through** in the Media tab.
+- **A media file cannot be added:** it may be copy-protected or damaged. If the program says that it needs the newest installer, run that installer once.
 - **No sound of the speaker:** allow the microphone in your computer's privacy settings.

@@ -5,7 +5,12 @@ The newest version is at the top. The program shows these words to people when t
 ## 1.3.0 (29 December 2026)
 
 ### New
+- Media: a new tab for videos, pictures and music, with a full player. Play, pause, jump to any time, repeat, play only a part, change the speed and volume, mark places to jump to, choose where it sits on the screen, and build a playlist. Nearly every common format works; the rest are converted when you add them.
+- Schedule: plan each day. Drag songs, scriptures, sermons, slides, announcements and media into it, and click one to go straight there. It saves by itself and is still there when you open the program again.
 - Backups on GitHub: keep the church's songs, backgrounds and settings in the church's private place on GitHub, every day by itself, and bring them back on any computer. Nothing is sent if that place is ever made public.
+
+### Better
+- A projector or second monitor is always filled edge to edge, with no pointer on it. It fills again by itself after it is unplugged, resized or minimised, and moves to the screen you left if you move the program to it.
 
 ## 1.2.0 (29 December 2026)
 
