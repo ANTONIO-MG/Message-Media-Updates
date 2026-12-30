@@ -11,6 +11,21 @@
 
 The dark side on the right always shows what the church sees. A red edge means something is on the screen.
 
+## The Live button
+
+It is at the top of the dark side.
+
+- **Live:** what you click goes straight to the screens, the phones and the broadcast.
+- **Live is off:** the screens show nothing. Click and look as much as you like; what you chose shows dimmed, with "Not on the screens".
+- Click it again to show what is chosen.
+- Announcements still show while it is off, because you send them yourself.
+
+## Coming back where you left it
+
+Message Media keeps your place by itself. When you open it again, the same item is open at the same slide, with your schedule and suggested presentation. Nothing goes on the screens until you show it.
+
+If the program stops by itself during a service, what was on the screens comes back too.
+
 ## The parts of the window
 
 - **Top:** Present, Customise, Library and Help. The sun and moon change between light and dark colours.
@@ -39,16 +54,20 @@ Drag the lines between the parts to make them wider or narrower. Drag the line u
 ## Sermons
 
 - Type a title, a date code or any words. Add a number to go to that paragraph, such as `65-0117 45`.
-- With a sermon open, type a paragraph number and press **Enter**.
+- **Jump to**, under an open sermon, goes to a paragraph number, or to a line as you begin to type it. The arrows beside it go to the next match. It works for Bible chapters too.
+- Spelling mistakes do not matter. The nearest match is shown, and a wavy line marks each word that was spelled differently. Scripture works the same way.
 - Sermons from PDF files show their original pages. You can change that in **Customise**.
 - **Import files** adds PDF, text or Markdown files.
 
-## Slides from PowerPoint and PDF
+## Slides from PowerPoint, PDF and Word
 
-- Choose **Slides**, then **Add presentation**.
+- Choose **Slides**, then **Add presentation or document**, or drop the file on the window. It takes PowerPoint (.pptx), PDF, Word, OpenDocument, rich text and plain text.
+- Word and text files are laid out in large words. Each heading, scripture or sermon title begins a new slide.
+- **To delete one,** click the bin beside it, then click again to confirm.
 - Type a slide's number and press **Enter** to jump to it.
 - PowerPoint movements are not played. If a slide does not look right, save it as a PDF and add that.
-- **Build suggested presentation** finds the scriptures, sermon paragraphs and songs named on the slides. Open one from the list, then press **Esc** to go back to your slide.
+- **Build suggested presentation** finds the scriptures, sermon paragraphs and songs on the slides. Open one from the list to see the words that matched in the middle, then press **Esc** to go back to your slide.
+- For the best match, begin a sermon with its date and title, such as `64-1205 The Identified Masterpiece Of God`, and a scripture with its reference, such as `Genesis 2:18-24`, followed by the words.
 - Words that are highlighted, coloured, underlined or bold on a slide also stand out in the scripture it quotes. Change their size, colour and movement under **Customise**, in **Words that stand out**.
 
 ## Three ways to see the words
@@ -115,6 +134,7 @@ Make a waiting screen, a poster or a notice. Add words, a scripture, a clock or 
 - **Click** an item to go straight to it, then show it as usual.
 - Drag items to change their order, or use the arrows. Type a line such as "Prayer" to keep your place.
 - Click the date to plan another day. The arrows beside it go one day at a time. An empty day can copy another day's items.
+- **Remove** one item with the cross beside it. **Clear the schedule** removes them all, for this day only; **Put it back** undoes it.
 - Everything is saved at once. It is still there when you close the program and open it again.
 
 ## Media: videos, pictures and music
@@ -219,7 +239,9 @@ Open **Library** and choose **Look for duplicates**. The fullest version of each
 
 ## If something goes wrong
 
-- **Nothing on the projector:** open **Screens** and check that the display is set to the live screen. Press **B** in case the screen is black.
+- **Nothing on the projector:** check that the button at the top right says **Live**. Then open **Screens** and check that the display is set to the live screen. Press **B** in case the screen is black.
+- **A part of the window says it stopped working:** click **Try again**. The screens are not affected.
+- **To report a problem:** open **Help**, then **Error log**. It notes what went wrong, without names, addresses or what was on the slides. Choose **Save the report to a file** to send it yourself.
 - **The words are too small:** lower **Most words per slide**, or tick **Fill the screen**.
 - **A song disappeared:** open **Library** and restore a backup with **Add what is missing**.
 - **Phones cannot open the link:** check that they are on the same Wi-Fi. Some guest networks block it.

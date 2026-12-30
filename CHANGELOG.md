@@ -2,6 +2,27 @@
 
 The newest version is at the top. The program shows these words to people when they update, so write them plainly.
 
+## 1.4.0 (30 December 2026)
+
+### New
+- Live button: when it is on, what you click goes straight to the screens. When it is off, the screens show nothing and you can click and prepare freely.
+- The program comes back where you left it: what was open, the schedule, the suggested presentation and a song you were still writing. If it stops in the middle of a service, it also puts back what was on the screens.
+- Jump to: a box under an open sermon or chapter. Type a paragraph number, or begin a line, and it goes straight there.
+- Word, OpenDocument, rich text and plain text files load like a PowerPoint or PDF.
+- A delete button beside every presentation in the list.
+- Clear the schedule: start the day with a clean page. "Put it back" undoes it.
+- Error log, under Help: what went wrong is noted, and sent to the developer when the computer is connected for it. Personal details are left out, and you can turn sending off.
+
+### Better
+- Build suggested presentation reads slides much more exactly. A sermon is known by the date its title begins with, and the paragraph by its words, even an unfinished line. The numbers of the date are never taken for verses, and a verse that a sermon mentions stays with the sermon.
+- A search result or schedule item opens with the words that matched in the middle, marked.
+- Search in sermons and scripture forgives more spelling mistakes, and underlines each word that was spelled differently.
+- Message Media is now for Florida Christian Fellowship and any other Message church in the world. The installer, the terms of use and the Help page say so.
+
+### Fixed
+- If one part of the window fails, the rest goes on and that part starts again. If the whole window stops, it opens again by itself while the screens keep showing.
+- One slide that cannot be read no longer stops a whole presentation from loading.
+
 ## 1.3.0 (29 December 2026)
 
 ### New
