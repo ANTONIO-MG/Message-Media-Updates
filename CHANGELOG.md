@@ -2,6 +2,13 @@
 
 The newest version is at the top. The program shows these words to people when they update, so write them plainly.
 
+## 1.4.2 (31 December 2026)
+
+### Better
+- The Live button is much smaller and sits beside Studio mode, so the live picture and the schedule have more room.
+- The bar with Songs, Scripture, Sermons and the rest is smaller and stands in the middle. The list on the left now reaches the bottom of the window.
+- "Other branches" now says "Other churches" everywhere.
+
 ## 1.4.1 (31 December 2026)
 
 ### Better

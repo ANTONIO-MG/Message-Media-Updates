@@ -42,8 +42,8 @@ Drag the lines between the parts to make them wider or narrower. Drag the line u
 - **Find a song online:** search in your web browser, then paste the page's address.
 - **Lines per slide:** choose above the slides. Put `---` on its own line in the words to force a new slide.
 - **Chorus:** tick **Chorus after each verse** when it is written only once. Press **R** to jump to it.
-- **Another branch's version:** open it and choose **Make our version**. Theirs stays as it is.
-- **Share songs:** open **Import and share songs** under the list to save your songs to a file for another branch, or add theirs.
+- **Another church's version:** open it and choose **Make our version**. Theirs stays as it is.
+- **Share songs:** open **Import and share songs** under the list to save your songs to a file for another church, or add theirs.
 
 ## Scripture
 
