@@ -241,7 +241,7 @@ Open **Library** and choose **Look for duplicates**. The fullest version of each
 
 - **Nothing on the projector:** check that the button at the top right says **Live**. Then open **Screens** and check that the display is set to the live screen. Press **B** in case the screen is black.
 - **A part of the window says it stopped working:** click **Try again**. The screens are not affected.
-- **To report a problem:** open **Help**, then **Error log**. It notes what went wrong, without names, addresses or what was on the slides. Choose **Save the report to a file** to send it yourself.
+- **To report a problem:** open **Help**, then **Error log**. It notes what went wrong, without names, addresses or what was on the slides. It is sent to the developer by itself when the computer is online, unless you turn that off there. You can also choose **Send the report now**, or **Save the report to a file**.
 - **The words are too small:** lower **Most words per slide**, or tick **Fill the screen**.
 - **A song disappeared:** open **Library** and restore a backup with **Add what is missing**.
 - **Phones cannot open the link:** check that they are on the same Wi-Fi. Some guest networks block it.

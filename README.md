@@ -4,8 +4,8 @@ Songs, scripture, sermons and slides on the screen, for Florida Christian Fellow
 
 ## Install
 
-- **Mac** with an Apple chip: [Message-Media-1.4.0-Mac.pkg](https://github.com/ANTONIO-MG/Message-Media-Updates/raw/main/installers/Message-Media-1.4.0-Mac.pkg)
-- **Windows**: [Message-Media-1.4.0-Windows.exe](https://github.com/ANTONIO-MG/Message-Media-Updates/raw/main/installers/Message-Media-1.4.0-Windows.exe)
+- **Mac** with an Apple chip: [Message-Media-1.4.1-Mac.pkg](https://github.com/ANTONIO-MG/Message-Media-Updates/raw/main/installers/Message-Media-1.4.1-Mac.pkg)
+- **Windows**: [Message-Media-1.4.1-Windows.exe](https://github.com/ANTONIO-MG/Message-Media-Updates/raw/main/installers/Message-Media-1.4.1-Windows.exe)
 
 The installers are not signed yet, so your computer warns before opening them. Your library stays as it is when you install over an older version.
 

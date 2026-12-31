@@ -2,6 +2,11 @@
 
 The newest version is at the top. The program shows these words to people when they update, so write them plainly.
 
+## 1.4.1 (31 December 2026)
+
+### Better
+- Error log: any computer can now send its report to the developer by itself when it is online. No account or key is needed. You can still turn this off under Help, Error log.
+
 ## 1.4.0 (30 December 2026)
 
 ### New
