@@ -2,6 +2,19 @@
 
 The newest version is at the top. The program shows these words to people when they update, so write them plainly.
 
+## 1.5.0 (31 December 2026)
+
+### New
+- Control from a phone or tablet: search songs, scripture and sermons, show them, go forward and back, and add to the schedule. Under Phones, choose “Turn control on”, scan the code or send the link, and allow the phone once at the computer. Up to five can be connected at one time, on the same network.
+- A background from your PowerPoint: when a PowerPoint is in the day's schedule, up to three of its own backgrounds are offered there, without the words. Choose one, and the songs, scriptures and sermons of that day stand on it, however far you read on. Add a PowerPoint from before this version again to use this.
+- 13 pictures of the Message come with the program, under Media and in Customise. All of them fill a full HD screen. One you delete stays deleted.
+
+### Better
+- Songs and scripture open in One screen, with the whole verse on the screen. The arrows go from verse to verse. If you chose another way to see them, that stays.
+- Scripture always shows the whole verse, unless you choose fewer words for larger letters. Songs keep a verse together up to 80 words.
+- Sermon slides are about even: up to 80 words, ending at a full sentence, and never with a few words left over. Short paragraphs share a slide, and the letters stay the same size from slide to slide.
+- On a new computer, sermons show as large words. For the printed pages, tick "Original PDF pages" in Customise, under Sermons.
+
 ## 1.4.2 (31 December 2026)
 
 ### Better

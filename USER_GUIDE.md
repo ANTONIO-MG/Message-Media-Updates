@@ -49,6 +49,7 @@ Drag the lines between the parts to make them wider or narrower. Drag the line u
 
 - Type a book, chapter and verse, such as `john 3 16` or `gen 1 13`. Press **Tab** to finish a book's name.
 - Type any words you remember to find the verse.
+- The whole verse is always on the screen, and the arrows go from verse to verse. For larger letters, lower **Most words per slide**.
 - At the end of a chapter, the right arrow reads on into the next one.
 
 ## Sermons
@@ -56,7 +57,8 @@ Drag the lines between the parts to make them wider or narrower. Drag the line u
 - Type a title, a date code or any words. Add a number to go to that paragraph, such as `65-0117 45`.
 - **Jump to**, under an open sermon, goes to a paragraph number, or to a line as you begin to type it. The arrows beside it go to the next match. It works for Bible chapters too.
 - Spelling mistakes do not matter. The nearest match is shown, and a wavy line marks each word that was spelled differently. Scripture works the same way.
-- Sermons from PDF files show their original pages. You can change that in **Customise**.
+- A slide holds up to 80 words and ends at a full sentence. Short paragraphs share a slide, so the slides are about even and the letters stay one size. To keep paragraphs apart, tick **One paragraph each** in **Customise**, under **Sermons**.
+- Sermons show as large words. For the printed pages of a PDF, tick **Original PDF pages** in the same place.
 - **Import files** adds PDF, text or Markdown files.
 
 ## Slides from PowerPoint, PDF and Word
@@ -71,6 +73,8 @@ Drag the lines between the parts to make them wider or narrower. Drag the line u
 - Words that are highlighted, coloured, underlined or bold on a slide also stand out in the scripture it quotes. Change their size, colour and movement under **Customise**, in **Words that stand out**.
 
 ## Three ways to see the words
+
+Songs and scripture open in **One screen**, sermons in **Tiles**. What you choose is remembered for each.
 
 - **Tiles:** small pictures of every slide.
 - **Plain text:** the words as a page. Click a number to show it.
@@ -134,6 +138,7 @@ Make a waiting screen, a poster or a notice. Add words, a scripture, a clock or 
 - **Click** an item to go straight to it, then show it as usual.
 - Drag items to change their order, or use the arrows. Type a line such as "Prayer" to keep your place.
 - Click the date to plan another day. The arrows beside it go one day at a time. An empty day can copy another day's items.
+- **Background for this day** appears when a PowerPoint is in the schedule. It offers up to three of that PowerPoint's own backgrounds, without the words. The one you choose stands behind the songs, scriptures and sermons of that day. **As usual** goes back. Words that are part of a picture cannot be taken out of it.
 - **Remove** one item with the cross beside it. **Clear the schedule** removes them all, for this day only; **Put it back** undoes it.
 - Everything is saved at once. It is still there when you close the program and open it again.
 
@@ -178,7 +183,23 @@ NDI® is a registered trademark of Vizrt NDI AB, and a separate product.
 
 ## Phones and tablets
 
-Choose **Phones** and switch on the link. People on the same network can scan the code and follow the screen. They can only watch.
+Both are under **Phones**, and work for devices on the same network as this computer. Each has a link of its own.
+
+**To follow:** choose **Turn link on**. People can scan the code and see the live screen. They can only watch.
+
+**To control the screens:**
+
+1. Choose **Turn control on**. Scan the code with the phone or tablet, or send it the link.
+2. On the phone, choose **Ask to connect**. A number appears.
+3. At the computer, check that the number is the same and choose **Allow**. This is needed once for each phone.
+
+- **Songs**, **Scripture** and **Sermons** search as the program does. Open a result, scroll through it, and tap a verse, paragraph or slide to show it.
+- **Back** and **Next** go through what is live, also into the next chapter. **Black** and **Hide text** work as on the computer.
+- **Schedule** has the day that is open on the computer. Tap an item to open it. The add button beside a title adds a whole song, chapter or sermon, or only the verse or paragraph you chose.
+- In studio mode, a tap previews, and **Go live** shows it.
+- What is open at the computer stays open, so someone can prepare there meanwhile.
+- Up to five devices can be connected at one time. Remove one with the cross beside its name.
+- The link stays the same, so it can be kept on the phone's home screen. It changes only if your network gives this computer another address.
 
 ## Follow the speaker
 
@@ -186,7 +207,7 @@ Choose **Listen** and start. Message Media listens to the reader, in English, an
 
 ## Change how it looks
 
-Open **Customise** and choose songs, scripture, sermons, slides, quotes or the alternative display. Each has its own font, size, colours, background, position and movement between slides. Pictures and videos can be used as backgrounds.
+Open **Customise** and choose songs, scripture, sermons, slides, quotes or the alternative display. Each has its own font, size, colours, background, position and movement between slides. Pictures and videos can be used as backgrounds, and 13 come with the program. Delete the ones you do not want; they will not come back.
 
 ## Bring songs over from another program
 
@@ -244,7 +265,7 @@ Open **Library** and choose **Look for duplicates**. The fullest version of each
 - **To report a problem:** open **Help**, then **Error log**. It notes what went wrong, without names, addresses or what was on the slides. It is sent to the developer by itself when the computer is online, unless you turn that off there. You can also choose **Send the report now**, or **Save the report to a file**.
 - **The words are too small:** lower **Most words per slide**, or tick **Fill the screen**.
 - **A song disappeared:** open **Library** and restore a backup with **Add what is missing**.
-- **Phones cannot open the link:** check that they are on the same Wi-Fi. Some guest networks block it.
+- **Phones cannot open the link:** check that they are on the same Wi-Fi. Some guest networks block it. If Windows asked whether Message Media may use the network, it must be allowed. If the link stopped working after some weeks, scan the code again: the computer may have another address.
 - **No quote of the day:** check the internet connection, then choose **Get today's quote**. An older quote can still be shown.
 - **No sound from a video or song:** check its volume, the volume under the live picture, and **Play through** in the Media tab.
 - **A media file cannot be added:** it may be copy-protected or damaged. If the program says that it needs the newest installer, run that installer once.
